@@ -1,4 +1,4 @@
-﻿namespace Desing_casa_materiale
+﻿namespace Desing_casa_material
 {
     // MOSTENIRE
     public class PiesaMobilier : ElementDesign

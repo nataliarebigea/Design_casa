@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace  Desing_casa_materiale
+namespace  Desing_casa_material
 {
     public class Camera
     {
